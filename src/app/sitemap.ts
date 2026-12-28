@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { siteDetails } from "@/data/siteDetails";
 import { DEFAULT_LOCALE, LOCALES, localePath } from "@/data/localized";
 import { getGuides } from "@/data/site/panduan";
+import { USAHA_GUIDES } from "@/data/site/panduanUsaha";
 import { getPublishedPosts } from "@/data/site/blog";
 import { COMPANION_PRODUCTS_LIVE } from "@/data/site/products";
 
@@ -45,6 +46,7 @@ const paths = [
   { path: "/hapus-akun", changeFrequency: "yearly" as const, priority: 0.3 },
   ...getPublishedPosts().map((post) => ({ path: `/blog/${post.slug}`, changeFrequency: "yearly" as const, priority: 0.5 })),
   ...getGuides(DEFAULT_LOCALE).map((g) => ({ path: `/panduan/${g.slug}`, changeFrequency: "monthly" as const, priority: 0.5 })),
+  ...USAHA_GUIDES.map((g) => ({ path: `/panduan/usaha/${g.slug}`, changeFrequency: "monthly" as const, priority: 0.7 })),
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

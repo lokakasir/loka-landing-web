@@ -8,6 +8,7 @@ import { LOCALES, type Locale } from '@/data/localized';
 import { siteDetails } from '@/data/siteDetails';
 import { siteLinks } from '@/data/site/links';
 import { BUSINESS_SLUGS, getBusinessCommon, getBusinessPage, isBusinessSlug } from '@/data/site/usaha';
+import { guideForBusiness } from '@/data/site/panduanUsaha';
 import { alternatesFor } from '@/lib/hreflang';
 import { Breadcrumb, ButtonLink, Container, IconTile, ProBadge, SectionHeading, TabletFrame, WhatsAppIcon } from '@/components/site/ui';
 import { CtaBand, FaqList } from '@/components/site/sections';
@@ -41,6 +42,7 @@ export default async function BusinessPage({ params }: Params) {
   const b = getBusinessPage(slug, locale);
   const c = getBusinessCommon(locale);
   const l = siteLinks(locale);
+  const guide = locale === 'id' ? guideForBusiness(slug) : undefined;
 
   return (
     <>
@@ -57,6 +59,11 @@ export default async function BusinessPage({ params }: Params) {
             <ButtonLink href={l.register} size="lg">{c.primary}</ButtonLink>
             <ButtonLink href={l.whatsapp(c.waMessage(b.name))} tone="secondary" size="lg" icon={<WhatsAppIcon />}>{c.whatsapp}</ButtonLink>
           </div>
+          {guide && (
+            <Link href={`${l.panduan}/usaha/${guide.slug}`} className="inline-flex min-h-11 items-center self-start font-semibold text-brand hover:underline lg:col-start-1">
+              Lihat cara pakainya, lengkap dengan gambar
+            </Link>
+          )}
         </Container>
       </section>
 

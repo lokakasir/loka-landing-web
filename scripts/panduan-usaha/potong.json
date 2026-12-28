@@ -1,0 +1,269 @@
+{
+  "cuci-mobil": {
+    "kabar-masuk": ["t-kabar-masuk", 0, 60, 2560, 1500],
+    "daftar": ["h-daftar2", 0, 1443, 1080, 890],
+    "layanan": ["h-form1", 0, 120, 1080, 1560],
+    "tim": ["h-tim", 0, 120, 1080, 2110],
+    "qr-meja": ["h-qrmeja", 0, 845, 1080, 1470],
+    "qris": ["h-qris", 0, 665, 1080, 1370],
+    "jalur": ["h-jalurbaru", 0, 945, 1080, 1375],
+    "slip": ["t-pengaturan", 1240, 300, 1320, 1000],
+    "buka-kasir": ["t-buka", 1440, 50, 1120, 850],
+    "kasir": ["t-keranjang2", 0, 60, 2560, 1500],
+    "plat": ["t-plat", 1440, 252, 1120, 730],
+    "booking": ["t-booking", 508, 180, 2052, 1360],
+    "mobil-datang": ["t-datang", 1440, 50, 1120, 1420],
+    "antrean": ["t-antrean3", 524, 185, 2036, 1360],
+    "pesan-meja": ["w-pesan-1", 0, 0, 780, 1690],
+    "terima": ["t-pesanqr", 1440, 50, 1120, 590],
+    "satu-nota": ["t-berjalan", 1540, 478, 1000, 855],
+    "belum-bayar": ["t-belumlunas", 900, 590, 760, 416],
+    "bayar": ["t-bayar5", 0, 60, 2560, 1490],
+    "tutup-kasir": ["t-tutup1", 0, 60, 2560, 1490],
+    "cs-pilih": ["c-kasir1", 0, 120, 1080, 2220],
+    "cs-plat": ["c-plat", 0, 120, 1080, 2200],
+    "cs-antrean": ["c-antrean", 0, 120, 1080, 2220],
+    "kabar-siap": ["t-kabar-siap", 680, 72, 1200, 212],
+    "web-jam": ["w-book-1", 0, 0, 780, 1640],
+    "web-tercatat": ["w-book-2", 0, 0, 780, 1010],
+    "laporan": ["h-laporan", 0, 120, 1080, 1780]
+  },
+  "restoran": {
+    "daftar": ["daftar", 0, 1655, 1080, 680],
+    "produk": ["produk", 0, 120, 1080, 1560]
+  },
+  "kafe": {
+    "daftar": ["daftar", 8, 1175, 1064, 1160],
+    "produk": ["produk", 0, 120, 1080, 1560],
+    "kasir": ["kasir", 0, 60, 2560, 1540],
+    "meja-denah": ["meja-denah", 508, 180, 2052, 960],
+    "simpan": ["simpan", 1440, 50, 1120, 560],
+    "dapur": ["dapur", 160, 180, 2400, 920],
+    "berjalan": ["berjalan", 508, 180, 2052, 1130],
+    "bayar": ["bayar", 0, 60, 2560, 1490],
+    "lunas": ["lunas", 380, 340, 1960, 920]
+  },
+  "katering": {
+    "daftar": ["daftar", 0, 1655, 1080, 680],
+    "produk": ["produk", 8, 120, 1064, 1560],
+    "kasir": ["kasir", 0, 60, 2560, 1540],
+    "jumlah": ["jumlah", 1703, 50, 857, 1500],
+    "ket": ["ket", 1440, 50, 1120, 720],
+    "dp": ["dp", 0, 60, 2560, 1490],
+    "kasbon": ["kasbon", 1440, 50, 1120, 870],
+    "belum-lunas": ["belum-lunas", 520, 180, 2040, 1080],
+    "nota": ["nota", 1520, 50, 1040, 1500]
+  },
+  "kuliner-lain": {
+    "daftar": ["../roti/daftar", 0, 1655, 1080, 680],
+    "produk": ["../roti/produk", 0, 120, 1080, 1560],
+    "kasir": ["../roti/kasir", 0, 60, 2560, 1540],
+    "bayar": ["../roti/bayar", 0, 60, 2560, 1490]
+  },
+  "minimarket": {
+    "daftar": ["daftar", 0, 1655, 1080, 680],
+    "produk": ["produk", 0, 120, 1080, 1560],
+    "kasir": ["kasir", 0, 280, 1080, 1890],
+    "bayar": ["bayar", 0, 120, 1080, 2220],
+    "kasbon": ["kasbon", 0, 1500, 1080, 830],
+    "grosir": ["grosir", 0, 540, 1080, 1420]
+  },
+  "fashion": {
+    "daftar": ["daftar", 0, 1655, 1080, 680],
+    "produk": ["produk", 0, 120, 1080, 1560],
+    "kasir": ["kasir", 0, 60, 2560, 1540],
+    "bayar": ["bayar", 0, 60, 2560, 1490],
+    "varian": ["varian", 0, 120, 1080, 1560]
+  },
+  "apotek": {
+    "daftar": ["daftar", 0, 1655, 1080, 680],
+    "produk": ["produk", 0, 120, 1080, 1560],
+    "kasir": ["kasir", 0, 60, 2560, 1540],
+    "bayar": ["bayar", 0, 60, 2560, 1490],
+    "ket": ["ket", 1440, 50, 1120, 1100],
+    "kedaluwarsa": ["kedaluwarsa-hp", 0, 120, 1080, 1560]
+  },
+  "toko-bangunan": {
+    "daftar": ["daftar", 0, 1655, 1080, 680],
+    "produk": ["produk", 0, 120, 1080, 1560],
+    "kasir": ["kasir", 0, 60, 2560, 1540],
+    "bayar": ["bayar", 0, 60, 2560, 1490],
+    "ket": ["ket", 1440, 50, 1120, 1100],
+    "penawaran": ["penawaran", 1440, 50, 1120, 1480],
+    "jadikan": ["jadikan", 1440, 50, 1120, 1480],
+    "aktif": ["aktif", 1240, 190, 1310, 1190]
+  },
+  "konter-pulsa": {
+    "daftar": ["daftar", 0, 1655, 1080, 680],
+    "produk": ["produk", 0, 120, 1080, 1560],
+    "kasir": ["kasir", 0, 60, 2560, 1540],
+    "bayar": ["bayar", 0, 60, 2560, 1490],
+    "ket": ["ket", 1440, 50, 1120, 330]
+  },
+  "toko-lain": {
+    "daftar": ["../atk/daftar", 0, 1655, 1080, 680],
+    "produk": ["../atk/produk", 0, 120, 1080, 1560],
+    "kasir": ["../atk/kasir", 0, 60, 2560, 1540],
+    "bayar": ["../atk/bayar", 0, 60, 2560, 1490]
+  },
+  "laundry": {
+    "daftar": ["daftar", 0, 1655, 1080, 680],
+    "produk": ["produk", 0, 120, 1080, 1560],
+    "kasir": ["kasir", 0, 60, 2560, 1540],
+    "ket": ["ket", 1440, 50, 1120, 1100],
+    "antrean": ["antrean", 520, 190, 2040, 1230],
+    "berjalan": ["berjalan", 520, 190, 2040, 895],
+    "bayar": ["bayar", 0, 60, 2560, 1490],
+    "berat": ["berat", 870, 135, 820, 735],
+    "simpan": ["simpan", 1440, 50, 1120, 560]
+  },
+  "salon": {
+    "daftar": ["daftar", 8, 1399, 1064, 936],
+    "produk": ["produk", 0, 120, 1080, 1560],
+    "kasir": ["kasir", 0, 60, 2560, 1540],
+    "ket": ["ket", 1440, 50, 1120, 560],
+    "antrean": ["antrean", 520, 190, 2040, 1230],
+    "berjalan": ["berjalan", 520, 190, 2040, 895],
+    "bayar": ["bayar", 0, 60, 2560, 1490],
+    "paket": ["paket", 8, 280, 1064, 1890],
+    "paket-form": ["paket-form", 8, 820, 1064, 1350]
+  },
+  "bengkel": {
+    "daftar": ["daftar", 0, 1655, 1080, 680],
+    "produk": ["produk", 0, 120, 1080, 1560],
+    "kasir": ["kasir", 0, 60, 2560, 1540],
+    "ket": ["ket", 1440, 50, 1120, 920],
+    "antrean": ["antrean", 520, 190, 2040, 1230],
+    "berjalan": ["berjalan", 520, 190, 2040, 895],
+    "bayar": ["bayar", 0, 60, 2560, 1490]
+  },
+  "servis-hp": {
+    "daftar": ["daftar", 0, 1655, 1080, 680],
+    "produk": ["produk", 0, 120, 1080, 1560],
+    "kasir": ["kasir", 0, 60, 2560, 1540],
+    "ket": ["ket", 1440, 50, 1120, 1100],
+    "antrean": ["antrean", 520, 190, 2040, 1230],
+    "berjalan": ["berjalan", 520, 190, 2040, 895],
+    "bayar": ["bayar", 0, 60, 2560, 1490]
+  },
+  "gym": {
+    "daftar": ["daftar", 0, 1607, 1080, 728],
+    "produk": ["produk", 0, 120, 1080, 1560],
+    "member": ["member", 0, 280, 1080, 1890],
+    "kartu": ["kartu", 0, 520, 1080, 1800],
+    "masuk": ["masuk", 0, 280, 1080, 1550],
+    "pilih": ["pilih", 0, 280, 1080, 1890],
+    "paket-baru": ["paket-baru", 0, 280, 1080, 1890],
+    "member-baru": ["member-baru", 0, 980, 1080, 1190],
+    "rinci": ["rinci", 0, 280, 1080, 1890],
+    "daftar-online": ["daftar-online", 0, 490, 1080, 1680],
+    "loket": ["loket", 0, 1215, 1080, 960],
+    "tutup": ["tutup", 0, 120, 1080, 2220],
+    "habis": ["habis", 0, 280, 1080, 1180],
+    "bayar": ["bayar", 0, 120, 1080, 2220]
+  },
+  "renang": {
+    "daftar": ["daftar", 0, 1607, 1080, 728],
+    "produk": ["produk", 0, 120, 1080, 1560],
+    "murid": ["murid", 0, 280, 1080, 1890],
+    "kelas-baru": ["kelas-baru2", 0, 280, 1080, 1890],
+    "kelas": ["kelas", 0, 280, 1080, 1260],
+    "absen": ["absen-masuk", 8, 280, 1064, 1120],
+    "buat-jadwal": ["buat-jadwal", 0, 980, 1080, 1200],
+    "murid-baru": ["murid-baru", 0, 980, 1080, 1200],
+    "jaga": ["jaga", 0, 1330, 1080, 990],
+    "pilih": ["pilih", 0, 280, 1080, 1890]
+  },
+  "percetakan": {
+    "daftar": ["daftar", 0, 1655, 1080, 680],
+    "produk": ["produk", 0, 120, 1080, 1560],
+    "kasir": ["kasir", 0, 60, 2560, 1540],
+    "ket": ["ket", 1440, 50, 1120, 760],
+    "antrean": ["antrean", 520, 190, 2040, 1230],
+    "berjalan": ["berjalan", 520, 190, 2040, 895],
+    "bayar": ["bayar", 0, 60, 2560, 1490]
+  },
+  "jasa-lain": {
+    "daftar": ["../jahit/daftar", 0, 1607, 1080, 728],
+    "produk": ["../jahit/produk", 0, 120, 1080, 1560],
+    "kasir": ["../jahit/kasir", 0, 60, 2560, 1540],
+    "ket": ["../jahit/ket", 1440, 50, 1120, 1100],
+    "antrean": ["../jahit/antrean", 520, 190, 2040, 1230],
+    "berjalan": ["../jahit/berjalan", 520, 190, 2040, 895],
+    "bayar": ["../jahit/bayar", 0, 60, 2560, 1490]
+  },
+  "padel": {
+    "daftar": ["daftar", 0, 1607, 1080, 728],
+    "produk": ["produk", 0, 120, 1080, 1560],
+    "kalender": ["kalender", 508, 180, 2052, 1390],
+    "lapangan-baru": ["lapangan-baru", 0, 280, 1080, 1890],
+    "link": ["link", 0, 280, 1080, 1345],
+    "pesan": ["../badminton/pesan", 8, 120, 1064, 2200],
+    "rincian": ["rincian", 1440, 50, 1120, 1100],
+    "bayar": ["bayar", 0, 60, 2560, 1490],
+    "web": ["web-booking-1", 0, 0, 780, 1700]
+  },
+  "futsal": {
+    "daftar": ["daftar", 0, 1655, 1080, 680],
+    "produk": ["produk", 0, 120, 1080, 1560],
+    "pesan": ["pesan", 8, 120, 1064, 2200],
+    "web": ["web-booking-1", 0, 0, 780, 1700]
+  },
+  "badminton": {
+    "daftar": ["daftar", 0, 1655, 1080, 680],
+    "produk": ["produk", 0, 120, 1080, 1560],
+    "pesan": ["pesan", 8, 120, 1064, 2200],
+    "web": ["web-booking-1", 0, 0, 780, 1700]
+  },
+  "biliar": {
+    "daftar": ["daftar", 0, 1655, 1080, 680],
+    "produk": ["produk", 0, 120, 1080, 1560],
+    "meja": ["meja", 508, 180, 2052, 740],
+    "mulai": ["mulai", 1440, 50, 1120, 1470],
+    "sesi": ["sesi", 1440, 50, 1120, 720],
+    "bayar": ["bayar", 0, 60, 2560, 1490],
+    "tarif": ["tarif", 890, 206, 764, 1150]
+  },
+  "rental-ps": {
+    "daftar": ["daftar", 0, 1655, 1080, 680],
+    "produk": ["produk", 0, 120, 1080, 1560],
+    "unit": ["unit", 508, 180, 2052, 790],
+    "mulai": ["mulai", 1440, 50, 1120, 1470],
+    "pilih": ["pilih", 1040, 460, 720, 1060],
+    "sesi": ["sesi", 1440, 50, 1120, 720],
+    "tambah-unit": ["tambah-unit", 900, 120, 760, 1360]
+  },
+  "rental-mobil": {
+    "daftar": ["daftar", 0, 1655, 1080, 680],
+    "produk": ["produk", 0, 120, 1080, 1560],
+    "daftar-unit": ["daftar-unit", 0, 280, 1080, 1120],
+    "sewa": ["sewa", 0, 120, 1080, 2220],
+    "serah": ["serah", 0, 120, 1080, 2220],
+    "kembali": ["kembali", 0, 120, 1080, 2220],
+    "tagih": ["tagih", 0, 270, 1080, 1890],
+    "jaga": ["jaga", 0, 1300, 1080, 1020],
+    "jalan": ["jalan", 0, 280, 1080, 1230],
+    "unit": ["unit", 0, 120, 1080, 2220],
+    "tutup": ["tutup", 0, 120, 1080, 2220]
+  },
+  "rental-lain": {
+    "daftar": ["../karaoke/daftar", 0, 1607, 1080, 728],
+    "produk": ["../karaoke/produk", 0, 120, 1080, 1560],
+    "tarif": ["../karaoke/tarif", 0, 690, 1080, 1340],
+    "tambah-unit": ["../karaoke/tambah-unit", 0, 890, 1080, 1450],
+    "berjalan": ["../karaoke/berjalan", 0, 280, 1080, 1890],
+    "mulai": ["../karaoke/mulai", 0, 780, 1080, 1400],
+    "sesi": ["../karaoke/sesi", 0, 690, 1080, 870],
+    "bayar": ["../karaoke/bayar", 0, 120, 1080, 2220]
+  },
+  "umum": {
+    "tim": ["../kafe/tim", 0, 120, 1080, 1500],
+    "qris": ["../cuci-mobil/h-qris", 0, 665, 1080, 1370],
+    "laporan": ["../cuci-mobil/h-laporan", 0, 120, 1080, 1780],
+    "buka-kasir": ["../cuci-mobil/t-buka", 1440, 50, 1120, 850],
+    "tutup-kasir": ["../padel/tutup", 0, 60, 2560, 1490],
+    "stok": ["../minimarket/stok", 8, 120, 1064, 1580],
+    "beli": ["beli", 8, 320, 1064, 2000],
+    "menu": ["menu", 0, 240, 1080, 2085]
+  }
+}

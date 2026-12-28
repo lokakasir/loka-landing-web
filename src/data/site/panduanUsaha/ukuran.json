@@ -1,0 +1,854 @@
+{
+ "apotek/bayar": [
+  1600,
+  931
+ ],
+ "apotek/daftar": [
+  900,
+  567
+ ],
+ "apotek/kasir": [
+  1600,
+  963
+ ],
+ "apotek/kedaluwarsa": [
+  900,
+  1300
+ ],
+ "apotek/ket": [
+  900,
+  884
+ ],
+ "apotek/produk": [
+  900,
+  1300
+ ],
+ "badminton/daftar": [
+  900,
+  567
+ ],
+ "badminton/pesan": [
+  900,
+  1861
+ ],
+ "badminton/produk": [
+  900,
+  1300
+ ],
+ "badminton/web": [
+  780,
+  1700
+ ],
+ "bengkel/antrean": [
+  1600,
+  965
+ ],
+ "bengkel/bayar": [
+  1600,
+  931
+ ],
+ "bengkel/berjalan": [
+  1600,
+  702
+ ],
+ "bengkel/daftar": [
+  900,
+  567
+ ],
+ "bengkel/kasir": [
+  1600,
+  963
+ ],
+ "bengkel/ket": [
+  900,
+  739
+ ],
+ "bengkel/produk": [
+  900,
+  1300
+ ],
+ "biliar/bayar": [
+  1600,
+  931
+ ],
+ "biliar/daftar": [
+  900,
+  567
+ ],
+ "biliar/meja": [
+  1600,
+  577
+ ],
+ "biliar/mulai": [
+  900,
+  1181
+ ],
+ "biliar/produk": [
+  900,
+  1300
+ ],
+ "biliar/sesi": [
+  900,
+  579
+ ],
+ "biliar/tarif": [
+  764,
+  1150
+ ],
+ "cuci-mobil/antrean": [
+  1600,
+  1069
+ ],
+ "cuci-mobil/bayar": [
+  1600,
+  931
+ ],
+ "cuci-mobil/belum-bayar": [
+  760,
+  416
+ ],
+ "cuci-mobil/booking": [
+  1600,
+  1060
+ ],
+ "cuci-mobil/buka-kasir": [
+  900,
+  683
+ ],
+ "cuci-mobil/cs-antrean": [
+  900,
+  1850
+ ],
+ "cuci-mobil/cs-pilih": [
+  900,
+  1850
+ ],
+ "cuci-mobil/cs-plat": [
+  900,
+  1833
+ ],
+ "cuci-mobil/daftar": [
+  900,
+  742
+ ],
+ "cuci-mobil/jalur": [
+  900,
+  1146
+ ],
+ "cuci-mobil/kabar-masuk": [
+  1600,
+  938
+ ],
+ "cuci-mobil/kabar-siap": [
+  900,
+  159
+ ],
+ "cuci-mobil/kasir": [
+  1600,
+  938
+ ],
+ "cuci-mobil/laporan": [
+  900,
+  1483
+ ],
+ "cuci-mobil/layanan": [
+  900,
+  1300
+ ],
+ "cuci-mobil/mobil-datang": [
+  900,
+  1141
+ ],
+ "cuci-mobil/pesan-meja": [
+  780,
+  1690
+ ],
+ "cuci-mobil/plat": [
+  900,
+  587
+ ],
+ "cuci-mobil/qr-meja": [
+  900,
+  1225
+ ],
+ "cuci-mobil/qris": [
+  900,
+  1142
+ ],
+ "cuci-mobil/satu-nota": [
+  900,
+  770
+ ],
+ "cuci-mobil/slip": [
+  900,
+  682
+ ],
+ "cuci-mobil/terima": [
+  900,
+  474
+ ],
+ "cuci-mobil/tim": [
+  900,
+  1758
+ ],
+ "cuci-mobil/tutup-kasir": [
+  1600,
+  931
+ ],
+ "cuci-mobil/web-jam": [
+  780,
+  1640
+ ],
+ "cuci-mobil/web-tercatat": [
+  780,
+  1010
+ ],
+ "fashion/bayar": [
+  1600,
+  931
+ ],
+ "fashion/daftar": [
+  900,
+  567
+ ],
+ "fashion/kasir": [
+  1600,
+  963
+ ],
+ "fashion/produk": [
+  900,
+  1300
+ ],
+ "fashion/varian": [
+  900,
+  1300
+ ],
+ "futsal/daftar": [
+  900,
+  567
+ ],
+ "futsal/pesan": [
+  900,
+  1861
+ ],
+ "futsal/produk": [
+  900,
+  1300
+ ],
+ "futsal/web": [
+  780,
+  1700
+ ],
+ "gym/bayar": [
+  900,
+  1850
+ ],
+ "gym/daftar": [
+  900,
+  607
+ ],
+ "gym/daftar-online": [
+  900,
+  1400
+ ],
+ "gym/habis": [
+  900,
+  983
+ ],
+ "gym/kartu": [
+  900,
+  1500
+ ],
+ "gym/loket": [
+  900,
+  800
+ ],
+ "gym/masuk": [
+  900,
+  1292
+ ],
+ "gym/member": [
+  900,
+  1575
+ ],
+ "gym/member-baru": [
+  900,
+  992
+ ],
+ "gym/paket-baru": [
+  900,
+  1575
+ ],
+ "gym/pilih": [
+  900,
+  1575
+ ],
+ "gym/produk": [
+  900,
+  1300
+ ],
+ "gym/rinci": [
+  900,
+  1575
+ ],
+ "gym/tutup": [
+  900,
+  1850
+ ],
+ "jasa-lain/antrean": [
+  1600,
+  965
+ ],
+ "jasa-lain/bayar": [
+  1600,
+  931
+ ],
+ "jasa-lain/berjalan": [
+  1600,
+  702
+ ],
+ "jasa-lain/daftar": [
+  900,
+  607
+ ],
+ "jasa-lain/kasir": [
+  1600,
+  963
+ ],
+ "jasa-lain/ket": [
+  900,
+  884
+ ],
+ "jasa-lain/produk": [
+  900,
+  1300
+ ],
+ "kafe/bayar": [
+  1600,
+  931
+ ],
+ "kafe/berjalan": [
+  1600,
+  881
+ ],
+ "kafe/daftar": [
+  900,
+  981
+ ],
+ "kafe/dapur": [
+  1600,
+  613
+ ],
+ "kafe/kasir": [
+  1600,
+  963
+ ],
+ "kafe/lunas": [
+  1600,
+  751
+ ],
+ "kafe/meja-denah": [
+  1600,
+  749
+ ],
+ "kafe/produk": [
+  900,
+  1300
+ ],
+ "kafe/simpan": [
+  900,
+  450
+ ],
+ "katering/belum-lunas": [
+  1600,
+  847
+ ],
+ "katering/daftar": [
+  900,
+  567
+ ],
+ "katering/dp": [
+  1600,
+  931
+ ],
+ "katering/jumlah": [
+  857,
+  1500
+ ],
+ "katering/kasbon": [
+  900,
+  699
+ ],
+ "katering/kasir": [
+  1600,
+  963
+ ],
+ "katering/ket": [
+  900,
+  579
+ ],
+ "katering/nota": [
+  900,
+  1298
+ ],
+ "katering/produk": [
+  900,
+  1320
+ ],
+ "konter-pulsa/bayar": [
+  1600,
+  931
+ ],
+ "konter-pulsa/daftar": [
+  900,
+  567
+ ],
+ "konter-pulsa/kasir": [
+  1600,
+  963
+ ],
+ "konter-pulsa/ket": [
+  900,
+  265
+ ],
+ "konter-pulsa/produk": [
+  900,
+  1300
+ ],
+ "kuliner-lain/bayar": [
+  1600,
+  931
+ ],
+ "kuliner-lain/daftar": [
+  900,
+  567
+ ],
+ "kuliner-lain/kasir": [
+  1600,
+  963
+ ],
+ "kuliner-lain/produk": [
+  900,
+  1300
+ ],
+ "laundry/antrean": [
+  1600,
+  965
+ ],
+ "laundry/bayar": [
+  1600,
+  931
+ ],
+ "laundry/berat": [
+  820,
+  735
+ ],
+ "laundry/berjalan": [
+  1600,
+  702
+ ],
+ "laundry/daftar": [
+  900,
+  567
+ ],
+ "laundry/kasir": [
+  1600,
+  963
+ ],
+ "laundry/ket": [
+  900,
+  884
+ ],
+ "laundry/produk": [
+  900,
+  1300
+ ],
+ "laundry/simpan": [
+  900,
+  450
+ ],
+ "minimarket/bayar": [
+  900,
+  1850
+ ],
+ "minimarket/daftar": [
+  900,
+  567
+ ],
+ "minimarket/grosir": [
+  900,
+  1183
+ ],
+ "minimarket/kasbon": [
+  900,
+  692
+ ],
+ "minimarket/kasir": [
+  900,
+  1575
+ ],
+ "minimarket/produk": [
+  900,
+  1300
+ ],
+ "padel/bayar": [
+  1600,
+  931
+ ],
+ "padel/daftar": [
+  900,
+  607
+ ],
+ "padel/kalender": [
+  1600,
+  1084
+ ],
+ "padel/lapangan-baru": [
+  900,
+  1575
+ ],
+ "padel/link": [
+  900,
+  1121
+ ],
+ "padel/pesan": [
+  900,
+  1861
+ ],
+ "padel/produk": [
+  900,
+  1300
+ ],
+ "padel/rincian": [
+  900,
+  884
+ ],
+ "padel/web": [
+  780,
+  1700
+ ],
+ "percetakan/antrean": [
+  1600,
+  965
+ ],
+ "percetakan/bayar": [
+  1600,
+  931
+ ],
+ "percetakan/berjalan": [
+  1600,
+  702
+ ],
+ "percetakan/daftar": [
+  900,
+  567
+ ],
+ "percetakan/kasir": [
+  1600,
+  963
+ ],
+ "percetakan/ket": [
+  900,
+  611
+ ],
+ "percetakan/produk": [
+  900,
+  1300
+ ],
+ "renang/absen": [
+  900,
+  947
+ ],
+ "renang/buat-jadwal": [
+  900,
+  1000
+ ],
+ "renang/daftar": [
+  900,
+  607
+ ],
+ "renang/jaga": [
+  900,
+  825
+ ],
+ "renang/kelas": [
+  900,
+  1050
+ ],
+ "renang/kelas-baru": [
+  900,
+  1575
+ ],
+ "renang/murid": [
+  900,
+  1575
+ ],
+ "renang/murid-baru": [
+  900,
+  1000
+ ],
+ "renang/pilih": [
+  900,
+  1575
+ ],
+ "renang/produk": [
+  900,
+  1300
+ ],
+ "rental-lain/bayar": [
+  900,
+  1850
+ ],
+ "rental-lain/berjalan": [
+  900,
+  1575
+ ],
+ "rental-lain/daftar": [
+  900,
+  607
+ ],
+ "rental-lain/mulai": [
+  900,
+  1167
+ ],
+ "rental-lain/produk": [
+  900,
+  1300
+ ],
+ "rental-lain/sesi": [
+  900,
+  725
+ ],
+ "rental-lain/tambah-unit": [
+  900,
+  1208
+ ],
+ "rental-lain/tarif": [
+  900,
+  1117
+ ],
+ "rental-mobil/daftar": [
+  900,
+  567
+ ],
+ "rental-mobil/daftar-unit": [
+  900,
+  933
+ ],
+ "rental-mobil/jaga": [
+  900,
+  850
+ ],
+ "rental-mobil/jalan": [
+  900,
+  1025
+ ],
+ "rental-mobil/kembali": [
+  900,
+  1850
+ ],
+ "rental-mobil/produk": [
+  900,
+  1300
+ ],
+ "rental-mobil/serah": [
+  900,
+  1850
+ ],
+ "rental-mobil/sewa": [
+  900,
+  1850
+ ],
+ "rental-mobil/tagih": [
+  900,
+  1575
+ ],
+ "rental-mobil/tutup": [
+  900,
+  1850
+ ],
+ "rental-mobil/unit": [
+  900,
+  1850
+ ],
+ "rental-ps/daftar": [
+  900,
+  567
+ ],
+ "rental-ps/mulai": [
+  900,
+  1181
+ ],
+ "rental-ps/pilih": [
+  720,
+  1060
+ ],
+ "rental-ps/produk": [
+  900,
+  1300
+ ],
+ "rental-ps/sesi": [
+  900,
+  579
+ ],
+ "rental-ps/tambah-unit": [
+  760,
+  1360
+ ],
+ "rental-ps/unit": [
+  1600,
+  616
+ ],
+ "restoran/daftar": [
+  900,
+  567
+ ],
+ "restoran/produk": [
+  900,
+  1300
+ ],
+ "salon/antrean": [
+  1600,
+  965
+ ],
+ "salon/bayar": [
+  1600,
+  931
+ ],
+ "salon/berjalan": [
+  1600,
+  702
+ ],
+ "salon/daftar": [
+  900,
+  792
+ ],
+ "salon/kasir": [
+  1600,
+  963
+ ],
+ "salon/ket": [
+  900,
+  450
+ ],
+ "salon/paket": [
+  900,
+  1599
+ ],
+ "salon/paket-form": [
+  900,
+  1142
+ ],
+ "salon/produk": [
+  900,
+  1300
+ ],
+ "servis-hp/antrean": [
+  1600,
+  965
+ ],
+ "servis-hp/bayar": [
+  1600,
+  931
+ ],
+ "servis-hp/berjalan": [
+  1600,
+  702
+ ],
+ "servis-hp/daftar": [
+  900,
+  567
+ ],
+ "servis-hp/kasir": [
+  1600,
+  963
+ ],
+ "servis-hp/ket": [
+  900,
+  884
+ ],
+ "servis-hp/produk": [
+  900,
+  1300
+ ],
+ "toko-bangunan/aktif": [
+  900,
+  818
+ ],
+ "toko-bangunan/bayar": [
+  1600,
+  931
+ ],
+ "toko-bangunan/daftar": [
+  900,
+  567
+ ],
+ "toko-bangunan/jadikan": [
+  900,
+  1189
+ ],
+ "toko-bangunan/kasir": [
+  1600,
+  963
+ ],
+ "toko-bangunan/ket": [
+  900,
+  884
+ ],
+ "toko-bangunan/penawaran": [
+  900,
+  1189
+ ],
+ "toko-bangunan/produk": [
+  900,
+  1300
+ ],
+ "toko-lain/bayar": [
+  1600,
+  931
+ ],
+ "toko-lain/daftar": [
+  900,
+  567
+ ],
+ "toko-lain/kasir": [
+  1600,
+  963
+ ],
+ "toko-lain/produk": [
+  900,
+  1300
+ ],
+ "umum/beli": [
+  900,
+  1692
+ ],
+ "umum/buka-kasir": [
+  900,
+  683
+ ],
+ "umum/laporan": [
+  900,
+  1483
+ ],
+ "umum/menu": [
+  900,
+  1738
+ ],
+ "umum/qris": [
+  900,
+  1142
+ ],
+ "umum/stok": [
+  900,
+  1336
+ ],
+ "umum/tim": [
+  900,
+  1250
+ ],
+ "umum/tutup-kasir": [
+  1600,
+  931
+ ]
+}

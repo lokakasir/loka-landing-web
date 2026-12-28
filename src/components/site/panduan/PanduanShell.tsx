@@ -5,6 +5,7 @@ import type { ReactNode } from 'react';
 
 import type { Locale } from '@/data/localized';
 import { getGuideGroups, getPanduanCopy, type Guide } from '@/data/site/panduan';
+import { USAHA_GUIDES } from '@/data/site/panduanUsaha';
 import { siteLinks } from '@/data/site/links';
 import { Container } from '../ui';
 import PanduanSearch, { type SearchItem } from './PanduanSearch';
@@ -18,10 +19,13 @@ export default function PanduanShell({ locale, active, children }: { locale: Loc
   const c = getPanduanCopy(locale);
   const l = siteLinks(locale);
   const groups = getGuideGroups(locale);
-  const items: SearchItem[] = groups.flatMap(gr => gr.guides.map(g => ({ title: g.title, desc: g.desc, group: gr.title, href: guideHref(locale, g.slug), keywords: keywords(g) })));
-  const activeGuide = groups.flatMap(g => g.guides).find(g => g.slug === active);
+  const items: SearchItem[] = groups.flatMap(gr => gr.guides.map(g => ({ title: g.title, desc: g.desc, group: gr.title, href: guideHref(locale, g.slug), keywords: keywords(g) }))).concat(
+    USAHA_GUIDES.map(g => ({ title: g.title, desc: g.desc, group: c.usahaTitle, href: guideHref(locale, `usaha/${g.slug}`), keywords: `${g.name} ${g.chapters.flatMap(ch => ch.topics.map(t => t.title)).join(' ')}` })),
+  );
+  const activeUsaha = USAHA_GUIDES.find(g => `usaha/${g.slug}` === active);
+  const activeGuide = activeUsaha ? { title: activeUsaha.title, group: c.usahaTitle } : groups.flatMap(g => g.guides).find(g => g.slug === active);
 
-  const link = (g: Guide, mobile?: boolean) => {
+  const link = (g: Pick<Guide, 'slug' | 'title'>, mobile?: boolean) => {
     const on = g.slug === active;
     return (
       <li key={g.slug}>
@@ -38,6 +42,13 @@ export default function PanduanShell({ locale, active, children }: { locale: Loc
 
   const nav = (mobile?: boolean) => (
     <div className="flex flex-col gap-6 md:gap-7">
+      <details open={Boolean(activeUsaha)} className="group/usaha flex flex-col gap-1.5">
+        <summary className="flex cursor-pointer list-none items-center justify-between rounded-lg px-3 py-1 text-xs font-bold tracking-[0.08em] text-mute uppercase hover:text-ink [&::-webkit-details-marker]:hidden">
+          {c.usahaTitle}
+          <ChevronDown size={16} aria-hidden className="transition-transform group-open/usaha:rotate-180" />
+        </summary>
+        <ul className="mt-1.5 flex flex-col gap-0.5">{USAHA_GUIDES.map(g => link({ slug: `usaha/${g.slug}`, title: g.name }, mobile))}</ul>
+      </details>
       {groups.map(gr => (
         <div key={gr.title} className="flex flex-col gap-1.5">
           <p className="px-3 text-xs font-bold tracking-[0.08em] text-mute uppercase">{gr.title}</p>

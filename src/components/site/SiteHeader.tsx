@@ -156,11 +156,10 @@ export default function SiteHeader({ locale }: { locale: Locale }) {
                   Download
                 </Link>
               </li>
-              {/* PDF, diunduh langsung. */}
               <li>
-                <a href={links.panduanPdf} download title="Download Panduan Pengguna (PDF)" className="text-ink transition-colors hover:text-brand" onClick={() => trackGuidePdfClick('header')}>
-                  Panduan (PDF)
-                </a>
+                <Link href={links.panduan} aria-current={pathname?.includes('/panduan') ? 'page' : undefined} className={clsx('transition-colors hover:text-brand', pathname?.includes('/panduan') ? 'font-bold text-brand' : 'text-ink')}>
+                  Panduan
+                </Link>
               </li>
             </ul>
           </nav>

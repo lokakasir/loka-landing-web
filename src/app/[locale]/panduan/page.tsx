@@ -9,6 +9,7 @@ import { ArrowRight, FileDown, PlayCircle } from 'lucide-react';
 import { LOCALES, type Locale } from '@/data/localized';
 import { siteDetails } from '@/data/siteDetails';
 import { getGuideGroups, getPanduanCopy } from '@/data/site/panduan';
+import { USAHA_GROUPS, USAHA_GUIDES } from '@/data/site/panduanUsaha';
 import { PANDUAN_PDF, siteLinks } from '@/data/site/links';
 import { alternatesFor } from '@/lib/hreflang';
 import { ButtonLink, WhatsAppIcon } from '@/components/site/ui';
@@ -49,6 +50,29 @@ export default async function PanduanPage({ params }: { params: Promise<{ locale
   return (
     <PanduanShell locale={locale}>
       <div className="flex flex-col gap-12 md:gap-14">
+        <section aria-labelledby="per-usaha" className="flex flex-col gap-5 md:gap-6">
+          <div className="flex flex-col gap-2">
+            <h2 id="per-usaha" className="text-2xl leading-tight font-bold md:text-[28px]">{c.usahaHeading}</h2>
+            <p className="text-[15px] leading-relaxed text-body md:text-base">{c.usahaDesc}</p>
+          </div>
+          <div className="flex flex-col gap-5">
+            {USAHA_GROUPS.map(gr => (
+              <div key={gr.title} className="flex flex-col gap-2">
+                <h3 className="text-[15px] font-bold">{gr.title}</h3>
+                <ul className="grid gap-x-6 border-t border-line sm:grid-cols-2">
+                  {USAHA_GUIDES.filter(g => gr.slugs.includes(g.slug)).map(g => (
+                    <li key={g.slug} className="border-b border-line">
+                      <Link href={guideHref(locale, `usaha/${g.slug}`)} className="group flex min-h-12 items-center justify-between gap-3 py-2.5 font-semibold hover:text-brand">
+                        {g.name}
+                        <ArrowRight size={16} aria-hidden className="shrink-0 text-mute group-hover:text-brand" />
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </section>
         <a href={PANDUAN_PDF} download className="group flex items-center gap-4 rounded-2xl border border-line bg-white p-4 transition hover:border-[#cdd2dc] hover:shadow-[0_12px_28px_rgba(16,24,40,0.10)] md:gap-5 md:p-5">
           <span className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-brand/10 text-brand">
             <FileDown size={24} aria-hidden />
